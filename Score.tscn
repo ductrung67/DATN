@@ -1,0 +1,69 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://Score text.gd" type="Script" id=2]
+[ext_resource path="res://Font/VintageCharm-Regular.otf" type="DynamicFontData" id=3]
+[ext_resource path="res://Font/PoetsenOne-Regular(1).ttf" type="DynamicFontData" id=4]
+
+[sub_resource type="DynamicFont" id=1]
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=2]
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=3]
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=4]
+font_data = ExtResource( 4 )
+
+[node name="Score" type="Node2D"]
+
+[node name="Score" type="Label" parent="." groups=["ScoreGroup"]]
+margin_left = 112.648
+margin_top = -9.8009
+margin_right = 154.648
+margin_bottom = 6.1991
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 1 )
+text = "Score"
+align = 1
+
+[node name="Score text" type="Label" parent="Score" groups=["ScoreGroup"]]
+margin_left = -9.0811
+margin_top = 10.1081
+margin_right = 50.9189
+margin_bottom = 30.1081
+custom_colors/font_color = Color( 0.219608, 0.290196, 0.0470588, 1 )
+custom_fonts/font = SubResource( 2 )
+text = "0"
+align = 1
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Best" type="Label" parent="."]
+margin_left = 257.969
+margin_top = -11.04
+margin_right = 291.969
+margin_bottom = 8.95996
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 3 )
+text = "Best"
+align = 1
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Best text" type="Label" parent="Best"]
+margin_left = -24.2933
+margin_top = 11.4454
+margin_right = 56.7067
+margin_bottom = 32.4454
+custom_colors/font_color = Color( 0.219608, 0.290196, 0.0470588, 1 )
+custom_fonts/font = SubResource( 4 )
+text = "0"
+align = 1
+valign = 1
